@@ -1,0 +1,18 @@
+name: AttributeSwap
+version: 1.0.0
+main: com.wildera.attributeswap.AttributeSwapPlugin
+api-version: '26.1'
+description: Vanilla-style attribute swapping for Paper (mace, axe, sword, spear, trident and more).
+commands:
+  attributeswap:
+    description: Reload or toggle AttributeSwap
+    usage: /attributeswap <reload|toggle>
+    aliases: [aswap]
+    permission: attributeswap.admin
+permissions:
+  attributeswap.use:
+    description: Allows attribute swapping
+    default: true
+  attributeswap.admin:
+    description: Allows /attributeswap
+    default: op

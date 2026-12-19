@@ -1,0 +1,12 @@
+# Master switch (also: /attributeswap toggle)
+enabled: true
+
+# How many ticks after a hotbar/offhand swap the attack still counts as a "swap hit".
+# 1 = same-tick swap, exactly like vanilla. Higher = more forgiving (laggy players / high ping).
+window-ticks: 1
+
+# If the pre-swap weapon was fully charged, allow the swapped hit to be a normal
+# falling critical hit (x1.5), like vanilla. Mace smash attacks are never touched.
+fix-crits: true
+
+debug: false
